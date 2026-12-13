@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kinbo: Beauty, Fashion and Lifestyle</title>
+<meta name="claude:search" content="Demo online shop for beauty, fashion and lifestyle products priced in taka. Browse, filter, save to a wishlist, fill a cart, try checkout and track a demo order. E-commerce storefront.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f7;--card:#fff;--ink:#202124;--mute:#62656b;--line:#e3e3e3;--acc:#f28c28;--ok:#1e7d46;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#17181a;--card:#222326;--ink:#f3f3f3;--mute:#a9acb2;--line:#37393d;--ok:#62c98b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#17181a;--card:#222326;--ink:#f3f3f3;--mute:#a9acb2;--line:#37393d;--ok:#62c98b}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Manrope,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}h1,h2,h3{line-height:1.2;margin:28px 0 12px}h1{font-size:clamp(2rem,6vw,3.6rem);font-weight:800}
+.bar{background:#202124;color:#fff;text-align:center;font-size:13px;padding:6px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);z-index:5}
+.w{max-width:1120px;margin:auto;padding:0 16px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.logo{font-size:24px;font-weight:800;margin-right:auto}.logo b{color:var(--acc)}
+nav{display:flex;gap:16px;overflow-x:auto;padding:6px 0;white-space:nowrap}
+input,select,textarea{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);max-width:100%}
+button,.btn{font:inherit;font-weight:600;padding:9px 16px;border:0;border-radius:8px;background:var(--acc);color:#202124;cursor:pointer;display:inline-block}
+.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.p,.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.art{display:grid;place-items:center;aspect-ratio:1;background:#fff;border-radius:8px;font-size:64px}
+.p h3{font-size:15px;margin:8px 0 2px}.old{text-decoration:line-through;color:var(--mute);font-size:13px}.ok{color:var(--ok)}small{color:var(--mute)}
+.hero{background:#202124;color:#fff;border-radius:18px;padding:clamp(24px,6vw,64px);margin-top:20px}
+.form{display:grid;gap:10px;max-width:560px}
+footer{background:#202124;color:#ddd;margin-top:48px;padding:24px 0}footer a{display:block}
+</style></head><body>
+<div class="bar">Free Delivery on Selected Orders | Shop Your Favourite Products Today!</div>
+<header><div class="w"><div class="row" style="padding-top:10px">
+<a class="logo" href="#home">🛍️ Kin<b>bo</b></a>
+<input id="q" list="sug" placeholder="Search products" aria-label="Search products"><datalist id="sug"></datalist>
+<a href="#wishlist">♡ <span id="wn"></span></a><a href="#cart">🛒 <span id="cn"></span></a></div>
+<nav><a href="#home">Home</a><a href="#shop">Shop</a><a href="#cat-Skincare">Skincare</a><a href="#cat-Cosmetics">Cosmetics</a><a href="#cat-Fashion">Fashion</a><a href="#cat-Lifestyle">Electronics & Lifestyle</a><a href="#new">New Arrivals</a><a href="#best">Best Sellers</a><a href="#track">Track Order</a><a href="#contact">Contact Us</a></nav></div></header>
+<main class="w" id="app"></main>
+<footer><div class="w grid">
+<div><b>Kinbo</b><p>Beauty, fashion and lifestyle in one place.</p></div>
+<div><a href="#about">About Us</a><a href="#shop">Shop</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a></div>
+<div><a href="#track">Track Order</a><a href="#shipping">Shipping Policy</a><a href="#returns">Returns & Cancellation</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms</a></div>
+<div>Phone, email, address and WhatsApp: add your details before launch.</div></div>
+<div class="w">© 2026 Kinbo. All Rights Reserved.</div></footer>
+<script>
+const P=`CeraVe Moisturizing Cream|1850|Skincare|🧴
+The Ordinary Niacinamide 10%|1450|Skincare|💧
+Neutrogena Hydro Boost Gel|1650|Skincare|🫙
+Vitamin C Face Serum|950|Skincare|🍊
+Aloe Vera Moisturizing Gel|550|Skincare|🌿
+Maybelline Fit Me Foundation|1200|Cosmetics|🪞
+Matte Lipstick Collection|650|Cosmetics|💄
+Sunscreen SPF 50|850|Skincare|☀️
+Men's Premium Casual Shirt|1250|Fashion|👔
+Women's Elegant Dress|1850|Fashion|👗
+Men's Slim Fit Jeans|1650|Fashion|👖
+Women's Fashion Handbag|1450|Fashion|👜
+Premium Leather Wallet|750|Fashion|👛
+Stylish Sunglasses|950|Fashion|🕶️
+Women's Fashion Watch|2250|Fashion|⌚
+Men's Casual Sneakers|2450|Fashion|👟
+Premium Wrist Watch|2850|Lifestyle|⌚
+Wireless Bluetooth Earbuds|1650|Lifestyle|🎧
+Luxury Perfume|1850|Lifestyle|🌸
+Travel Backpack|1450|Lifestyle|🎒
+Hair Care Shampoo|650|Cosmetics|🧼
+Premium Makeup Brush Set|850|Cosmetics|🖌️`.split('\n').map((l,i)=>{const[n,p,c,e]=l.split('|');return{i,n,p:+p,c,e,old:Math.round(p*1.15/10)*10,r:(4+(i*7%10)/10).toFixed(1)}});
+const $=s=>document.querySelector(s),T=n=>'৳'+n.toLocaleString('en-IN');
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let cart=load('cart',{}),wish=load('wish',[]),orders=load('orders',[]),off=0,sort='new',max=3000,minR=0;
+sug.innerHTML=P.map(p=>`<option value="${p.n}">`).join('');
+const card=p=>`<div class="p"><a href="#product-${p.i}"><div class="art" role="img" aria-label="${p.n}">${p.e}</div><h3>${p.n}</h3></a>
+<div><b>${T(p.p)}</b> <span class="old">${T(p.old)}</span> <small class="ok">${Math.round(100-p.p/p.old*100)}% off</small></div><small>★ ${p.r} sample rating</small>
+<div class="row"><button data-add="${p.i}">Add to Cart</button><button class="alt" data-wish="${p.i}" aria-label="Wishlist">${wish.includes(p.i)?'♥':'♡'}</button></div></div>`;
+const grid=a=>a.length?`<div class="grid">${a.map(card).join('')}</div>`:`<div class="box">No products here yet. <a href="#shop"><b>Browse all products</b></a></div>`;
+const lines=()=>Object.entries(cart).map(([i,n])=>({p:P[i],n}));
+const sub=()=>lines().reduce((s,l)=>s+l.p.p*l.n,0);
+const text={about:['Making Everyday Shopping Simple and Enjoyable.','We bring beauty, cosmetics, fashion and lifestyle products together. Our mission is easy, honest shopping; our vision is a store Bangladesh trusts. Customers come first, and product sources should be verified before sale.'],
+faq:['FAQ','How do I pay? Cash on Delivery is planned first. Are these products genuine? These are sample listings and authenticity has not been verified.'],
+shipping:['Shipping & Delivery','Placeholder: Dhaka ৳80, outside Dhaka ৳150. Confirm charges and delivery times before launch.'],
+returns:['Returns, Refunds & Cancellation','Placeholder: request a return within 7 days for unused items. Cancel before shipping. Review before launch.'],
+privacy:['Privacy Policy','Placeholder: in this demo, cart, wishlist and orders stay in your browser.'],
+terms:['Terms & Conditions','Placeholder: this is a demonstration store. No goods are sold or delivered.'],
+contact:['Contact Us','Business email, phone, address, Facebook, Instagram, WhatsApp and map location are not set yet. The message form will be added once there is an inbox to receive it.']};
+function view(){
+const h=location.hash.slice(1)||'home',a=$('#app'),q=$('#q').value.toLowerCase();
+$('#cn').textContent=lines().reduce((s,l)=>s+l.n,0);$('#wn').textContent=wish.length;
+if(q){a.innerHTML=`<h2>Search results</h2>`+grid(P.filter(p=>p.n.toLowerCase().includes(q)))}
+else if(h==='home')a.innerHTML=`<section class="hero"><h1>Discover Products You'll Love</h1><p>Explore quality products, beauty essentials and modern fashion, all in one place.</p><div class="row"><a class="btn" href="#shop">Shop Now</a><a class="btn alt" style="color:#fff" href="#cats">Explore Categories</a></div></section>${cats()}<h2>Trending Products</h2>${grid(P.slice(0,8))}<h2>New Arrivals</h2>${grid(P.slice(-4))}<div class="hero"><h2>Upgrade Your Style, Refresh Your Beauty!</h2><a class="btn" href="#shop">Shop Offers</a></div><h2>Why Shop With Us?</h2><div class="grid">${['Quality Products','Secure Shopping','Easy Ordering','Customer Support'].map(x=>`<div class="box"><b>${x}</b></div>`).join('')}</div>`;
+else if(h==='cats')a.innerHTML=cats();
+else if(h==='shop'||h.startsWith('cat-')){const c=h.slice(4);let l=P.filter(p=>(h==='shop'||p.c===c)&&p.p<=max&&p.r>=minR);
+l.sort({new:(x,y)=>y.i-x.i,low:(x,y)=>x.p-y.p,high:(x,y)=>y.p-x.p,pop:(x,y)=>y.r-x.r}[sort]);
+const opt=(o,v)=>o.map(([k,t])=>`<option value="${k}" ${k==v?'selected':''}>${t}</option>`).join('');
+a.innerHTML=`<h2>${h==='shop'?'All Products':c}</h2><div class="row" style="margin-bottom:14px"><select id="s">${opt([['new','Newest'],['low','Price: low to high'],['high','Price: high to low'],['pop','Top rated']],sort)}</select><select id="m">${opt([[3000,'Any price'],[1000,'Up to ৳1,000'],[2000,'Up to ৳2,000']],max)}</select><select id="r">${opt([[0,'Any rating'],[4.5,'4.5★ and up']],minR)}</select></div>`+grid(l);
+s.onchange=e=>{sort=s.value;view()};m.onchange=()=>{max=+m.value;view()};r.onchange=()=>{minR=+r.value;view()}}
+else if(h==='new')a.innerHTML='<h2>New Arrivals</h2>'+grid(P.slice(-8));
+else if(h==='best')a.innerHTML='<h2>Best Sellers (sample)</h2>'+grid([...P].sort((x,y)=>y.r-x.r).slice(0,8));
+else if(h==='wishlist')a.innerHTML='<h2>Wishlist</h2>'+grid(P.filter(p=>wish.includes(p.i)));
+else if(h.startsWith('product-')&&P[h.slice(8)]){const p=P[h.slice(8)];a.innerHTML=`<p><a href="#shop">Shop</a> / <a href="#cat-${p.c}">${p.c}</a></p><div class="row" style="align-items:start"><div class="art" style="flex:1 1 260px;font-size:140px;max-width:420px">${p.e}</div><div style="flex:1 1 280px"><h2>${p.n}</h2><h3>${T(p.p)} <span class="old">${T(p.old)}</span></h3><p>Sample listing for ${p.n}. Add the verified description, specifications, sizes and photos before selling.</p><p class="ok">Sample stock: available</p><div class="row"><input id="qty" type="number" min="1" value="1" style="width:80px" aria-label="Quantity"><button data-add="${p.i}">Add to Cart</button><button data-buy="${p.i}">Buy Now</button><button class="alt" data-wish="${p.i}">${wish.includes(p.i)?'♥ Saved':'♡ Wishlist'}</button></div><p><a href="#shipping">Delivery information</a> | <a href="#returns">Return policy</a></p></div></div><h2>Related Products</h2>`+grid(P.filter(x=>x.c===p.c&&x!==p).slice(0,4))}
+else if(h==='cart'||h==='checkout'){if(!lines().length)a.innerHTML='<h2>Your cart is empty</h2><a class="btn" href="#shop">Continue Shopping</a>';
+else if(h==='cart')a.innerHTML='<h2>Shopping Cart</h2>'+lines().map(({p,n})=>`<div class="box row"><span style="font-size:36px">${p.e}</span><b style="margin-right:auto">${p.n}<br><small>${T(p.p)}</small></b><button class="alt" data-q="${p.i},-1">−</button>${n}<button class="alt" data-q="${p.i},1">+</button><button class="alt" data-q="${p.i},-999">Remove</button></div>`).join('')+`<p>Subtotal ${T(sub())}<br>Discount ${T(Math.round(sub()*off))}<br><b>Total before delivery ${T(sub()-Math.round(sub()*off))}</b></p><div class="row"><input id="cp" placeholder="Coupon (try SAVE10)"><button class="alt" id="ap">Apply</button><a href="#shop">Continue Shopping</a><a class="btn" href="#checkout">Proceed to Checkout</a></div>`;
+else{a.innerHTML=`<h2>Checkout</h2><p class="box">Demo checkout: orders are saved only in this browser. Nothing is sent to a store, charged or delivered.</p><form class="form" id="f"><input required placeholder="Full name"><input required id="ph" type="tel" pattern="01[3-9][0-9]{8}" placeholder="Phone (01XXXXXXXXX)"><input type="email" placeholder="Email"><textarea required placeholder="Delivery address"></textarea><select id="dv">${'Dhaka,Chattogram,Rajshahi,Khulna,Barishal,Sylhet,Rangpur,Mymensingh'.split(',').map(d=>`<option>${d}</option>`).join('')}</select><input required placeholder="District"><input required placeholder="Area / Upazila"><input placeholder="Postal code"><textarea placeholder="Order notes"></textarea><select><option>Cash on Delivery</option><option disabled>bKash (not set up)</option><option disabled>Nagad (not set up)</option><option disabled>Card (not set up)</option></select><div class="box">${lines().map(l=>`${l.p.n} × ${l.n}`).join('<br>')}<br><b id="tt"></b></div><label><input type="checkbox" required> I agree to the <a href="#terms"><u>Terms & Conditions</u></a></label><button>Place Order</button></form>`;
+const tot=()=>{const d=dv.value==='Dhaka'?80:150,x=Math.round(sub()*off);tt.textContent=`Subtotal ${T(sub())}, delivery ${T(d)}, discount ${T(x)}, total ${T(sub()+d-x)}`};dv.onchange=tot;tot();
+f.onsubmit=e=>{e.preventDefault();const id='KB-'+Date.now().toString(36).toUpperCase();orders.push({id,ph:ph.value});save('orders',orders);cart={};off=0;save('cart',cart);a.innerHTML=`<h2>Demo order saved</h2><p>Your order number is <b>${id}</b>. It was not sent to a store and no payment was taken.</p><a class="btn" href="#track">Track Order</a>`;$('#cn').textContent=0}}}
+else if(h==='track'){a.innerHTML='<h2>Track Order</h2><form class="form" id="t"><input id="oid" required placeholder="Order number"><input id="op" required placeholder="Phone number"><button>Check status</button></form><div id="res"></div>';
+t.onsubmit=e=>{e.preventDefault();const o=orders.find(o=>o.id===oid.value.trim().toUpperCase()&&o.ph===op.value.trim());res.innerHTML=o?'<ol>'+'Order Placed,Order Confirmed,Processing,Shipped,Out for Delivery,Delivered'.split(',').map((s,i)=>`<li>${i?'<small>'+s+'</small>':'<b class="ok">✓ '+s+'</b>'}</li>`).join('')+'</ol>':'<p>No order matches. Check both fields; demo orders are found only in the browser that placed them.</p>'}}
+else{const t=text[h];a.innerHTML=t?`<h2>${t[0]}</h2><p style="max-width:65ch">${t[1]}</p>`:'<h2>404: page not found</h2><a class="btn" href="#home">Go home</a>'}}
+function cats(){return `<h2>Shop by Category</h2><div class="grid">${[['Skincare','🧴'],['Cosmetics','💄'],['Fashion','👗'],['Lifestyle','🎧']].map(([c,e])=>`<a class="box" href="#cat-${c}"><div class="art">${e}</div><b>${c}</b><br><small>Explore</small></a>`).join('')}</div>`}
+document.addEventListener('click',e=>{const d=e.target.dataset;
+if(d.add||d.buy){const i=d.add||d.buy,n=Math.max(1,Math.floor(+($('#qty')&&location.hash==='#product-'+i?$('#qty').value:1))||1);cart[i]=(cart[i]||0)+n;save('cart',cart);if(d.buy)location.hash='checkout';else{view();document.querySelectorAll(`[data-add="${i}"]`).forEach(b=>b.textContent='Added ✓')}}
+else if(d.wish){const i=+d.wish;wish=wish.includes(i)?wish.filter(x=>x!==i):[...wish,i];save('wish',wish);view()}
+else if(d.q){const[i,n]=d.q.split(',');cart[i]+=+n;if(cart[i]<1)delete cart[i];save('cart',cart);view()}
+else if(e.target.id==='ap'){off=$('#cp').value.trim().toUpperCase()==='SAVE10'?.1:0;view();if(!off)$('#cp').placeholder='Code not valid'}});
+$('#q').oninput=view;
+addEventListener('hashchange',()=>{$('#q').value='';view();scrollTo(0,0)});view();
+</script></body></html>
